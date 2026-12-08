@@ -74,6 +74,15 @@
         "Deployed the algorithms to the HD-map labeling production platform, boosting labeling efficiency by 1,000% and replacing manual operations."
       ],
       "location": "Shanghai, China"
+    },
+    {
+      "company": "Wuji Technology",
+      "role": "Magnetic Control System Design",
+      "date": "Jun 2018 – Sep 2018",
+      "highlights": [
+        "Simulated magnetic fields and forces in COMSOL Multiphysics and evaluated how coil and magnet parameters affected actuator performance.",
+        "Designed a PI position controller using measured force–current relationships and adjusted coil current with pulse-width modulation."
+      ]
     }
   ],
   "logos": {
@@ -112,6 +121,18 @@
       "preview": "images/previews/company-huawei.webp",
       "preview_width": 181,
       "preview_height": 181
+    },
+    "Wuji Technology": {
+      "source": "https://www.wuji.tech/favicon.svg",
+      "path": "images/originals/company-wuji.svg",
+      "sha256": "6c984ae5d5e009316395807edcf562bb742c390fffe374a97d1ed5896b3895bd",
+      "bytes": 990,
+      "width": 48,
+      "height": 48,
+      "frames": 1,
+      "preview": "images/originals/company-wuji.svg",
+      "preview_width": 48,
+      "preview_height": 48
     }
   }
 }
