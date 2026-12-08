@@ -6,8 +6,6 @@
       "department": "Robotics Software",
       "date": "Oct 2026 – Present",
       "highlights": [
-        "Implemented Isaac Lab tutorial scripts demonstrating different physics backends and the use of PyTorch and NVIDIA Warp.",
-        "Trained Franka and SO-101 arms to perform lifting tasks using curriculum-based reinforcement learning with PPO.",
         "Brought up Agile ONE SN on Isaac OS and enabled inference with GR00T N1.7 and N2 Turbo.",
         "Investigated and reduced the sim2real gap during Agile ONE SN deployment."
       ],
