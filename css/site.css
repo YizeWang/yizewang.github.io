@@ -693,8 +693,11 @@ figcaption {
 .career-meta > .career-role,
 .career-meta > .career-team {
   font-size: var(--font-content);
-  font-weight: 600;
   color: var(--heading);
+}
+
+.career-meta > .career-role {
+  font-weight: 600;
 }
 
 .career-meta > span + span::before {
