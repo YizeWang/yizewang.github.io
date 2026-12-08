@@ -109,7 +109,7 @@ for entry in career_data['entries']:
     else:
         career += f'<h3>{esc(entry["company"])}</h3>'
     metadata = [f'<span class="career-role">{esc(entry["role"])}</span>']
-    for key in ('department', 'team', 'location'):
+    for key in ('team', 'department', 'location'):
         if entry.get(key):
             metadata.append(f'<span class="career-{key}">{esc(entry[key])}</span>')
     position_date = '' if date_at_company else f'<p class="date">{esc(entry["date"])}</p>'

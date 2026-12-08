@@ -690,7 +690,8 @@ figcaption {
   color: var(--muted);
 }
 
-.career-meta > .career-role {
+.career-meta > .career-role,
+.career-meta > .career-team {
   font-size: var(--font-content);
   font-weight: 600;
   color: var(--heading);

@@ -3,6 +3,7 @@
     {
       "company": "NVIDIA",
       "role": "Senior Software Engineer",
+      "team": "Isaac Deployment",
       "department": "Robotics Software",
       "date": "Oct 2026 – Present",
       "highlights": [
@@ -14,6 +15,7 @@
     {
       "company": "NVIDIA",
       "role": "Senior Software Engineer",
+      "team": "Road Graph Fusion",
       "department": "Automotive Department",
       "date": "Sep 2024 – Oct 2026",
       "highlights": [
@@ -28,6 +30,7 @@
       "company": "DJI Automotive",
       "department": "Planning and Control Department",
       "role": "Algorithm Engineer",
+      "team": "Road Structure",
       "date": "Jul 2021 – May 2024",
       "projects": [
         {
@@ -67,6 +70,7 @@
       "company": "Huawei",
       "department": "Intelligent Automotive Business Unit",
       "role": "Algorithm Intern",
+      "team": "HD Map",
       "date": "Jun 2020 – Sep 2020",
       "highlights": [
         "Developed intersection path-planning algorithms using third-order Bézier curve optimization, lane-group combinatorial optimization, and Hybrid A* to generate smooth, collision-free reference lines that respect vehicle kinematics.",
@@ -77,13 +81,14 @@
     },
     {
       "company": "Wuji Technology",
-      "role": "Magnetic Control System Design",
+      "role": "Engineering Intern",
       "date": "Jun 2018 – Sep 2018",
       "highlights": [
         "Co-designed a solenoid-based linear actuator that motivated the SOTA motors in Wuji Hands.",
         "Simulated magnetic fields and forces in COMSOL to evaluate coil and magnet parameters, guiding prototype design.",
         "Implemented a PWM-driven PI position controller from experimentally measured force–current data and analyzed bottlenecks."
-      ]
+      ],
+      "location": "Shanghai, China"
     }
   ],
   "logos": {
