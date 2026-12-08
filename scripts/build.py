@@ -92,6 +92,7 @@ def career_highlights(items, term_links=None):
     rendered = []
     for item in items:
         text = esc(item)
+        text = re.sub(r'\*\*([^*]+)\*\*', r'<strong>\1</strong>', text)
         for label, url in (term_links or {}).items():
             text = re.sub(r'\b' + re.escape(label) + r'\b',
                           lambda match: f'<a href="{esc(url, quote=True)}">{match[0]}</a>', text)

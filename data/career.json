@@ -80,8 +80,9 @@
       "role": "Magnetic Control System Design",
       "date": "Jun 2018 – Sep 2018",
       "highlights": [
-        "Simulated magnetic fields and forces in COMSOL Multiphysics and evaluated how coil and magnet parameters affected actuator performance.",
-        "Designed a PI position controller using measured force–current relationships and adjusted coil current with pulse-width modulation."
+        "Co-designed a solenoid-based linear actuator that motivated the SOTA motors in **Wuji Hands**.",
+        "Simulated magnetic fields and forces in COMSOL to evaluate coil and magnet parameter trade-offs, guiding NdFeB magnet selection and prototype coil design.",
+        "Implemented a PWM-driven PI position controller from experimentally measured force–current data, and analyzed force, thermal, and flux-leakage bottlenecks."
       ]
     }
   ],
